@@ -32,3 +32,16 @@ The `PX4_QGroundControl_Takeoff_Hover.png` image shows the simulated drone and Q
 
 ## Note
 The simulation was tested in the available Gazebo environment. The outdoor-world configuration should be verified separately before claiming that requirement as completed.
+
+## Outdoor World Simulation
+
+The PX4 SITL simulation was tested using Gazebo Harmonic with the X500 drone in the outdoor lawn world.
+
+The drone was successfully spawned in the simulation. QGroundControl was used to initiate takeoff. The drone reached approximately 10 feet and maintained a stable hover.
+
+## Additional Evide
+nce
+
+- Gazebo outdoor world screenshot
+- QGroundControl takeoff and hover screenshot
+- outdoor_world.sdf
